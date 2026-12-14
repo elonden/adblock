@@ -1,1 +1,7 @@
 blocked_unsorted.txt
+blocked_domain.txt
+blocked_domain_unsorted.txt
+blocked_url.txt
+blocked_url.txt
+blocked_url_unsorted.txt
+.gitignore
